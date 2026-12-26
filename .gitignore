@@ -1,0 +1,9 @@
+venv/
+.venv/
+data/*.csv
+models/*.joblib
+.env
+__pycache__/
+*.pyc
+logs/
+.ipynb_checkpoints/

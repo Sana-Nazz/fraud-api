@@ -20,3 +20,4 @@ Edit config.json, or set the FRAUD_THRESHOLD environment variable. Restart the s
 ## Security
 
 Never load a model file from a source you do not trust.
+Project goal: flag risky transactions.
